@@ -1,0 +1,28 @@
+{
+  "name": "article-enhancement-script",
+  "version": "1.0.0",
+  "description": "Automatically enhance articles by analyzing top Google search results and using LLM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "article",
+    "enhancement",
+    "google-search",
+    "web-scraping",
+    "llm",
+    "gemini"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "puppeteer": "^23.10.4",
+    "chalk": "^4.1.2"
+  }
+}
